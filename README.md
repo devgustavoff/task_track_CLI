@@ -4,7 +4,7 @@ Um gerenciador de tarefas via linha de comando, simples e eficiente. Persiste da
 
 ## Project source
 
-This is a project from [Roadmap](https://roadmap.sh/)ick [this link](https://github.com/devgustavoff/task_track_CLI) to checkout the project
+This is a project from Roadmap. Click [this link](https://github.com/devgustavoff/task_track_CLI) to checkout the project
 
 ## Funcionalidades
 
