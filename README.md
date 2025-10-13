@@ -1,5 +1,7 @@
 # Task Tracker CLI
 
+[Repositório](https://github.com/devgustavoff/task_track_CLI)
+
 Um gerenciador de tarefas via linha de comando, simples e eficiente. Persiste dados em JSON e permite controlar tarefas com status (todo, in-progress, done).
 
 ## Funcionalidades
